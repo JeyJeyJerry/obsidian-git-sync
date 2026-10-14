@@ -4,31 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "70e5e8a40ffc14cb",
+        "id": "23b3ce72122d14d7",
         "type": "tabs",
         "children": [
           {
-            "id": "523f2aaace9db8a6",
+            "id": "907b4ce5c8dbf9ed",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "obsidian-git-sync/100 - Index/Ruotsi script.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Ruotsi script"
+              "type": "hearth-home-view",
+              "state": {},
+              "icon": "hearth-crystal-themed",
+              "title": "Home"
             }
           }
         ]
@@ -111,8 +97,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.3940315246582,
-    "collapsed": true
+    "width": 346.3940315246582
   },
   "right": {
     "id": "77bcd734db37ed44",
@@ -244,7 +229,7 @@
       "hearth:Open Hearth home": false
     }
   },
-  "active": "523f2aaace9db8a6",
+  "active": "907b4ce5c8dbf9ed",
   "lastOpenFiles": [
     "obsidian-git-sync/100 - Index/Ruotsi script.md",
     "testi.md",
