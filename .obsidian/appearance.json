@@ -7,5 +7,6 @@
   "enabledCssSnippets": [],
   "nativeMenus": false,
   "textFontFamily": "JetBrainsMono Nerd Font",
-  "monospaceFontFamily": "JetBrainsMono Nerd Font"
+  "monospaceFontFamily": "JetBrainsMono Nerd Font",
+  "showRibbon": true
 }

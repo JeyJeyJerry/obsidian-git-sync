@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "23b3ce72122d14d7",
+        "id": "e519eae0bd848856",
         "type": "tabs",
         "children": [
           {
-            "id": "907b4ce5c8dbf9ed",
+            "id": "6e076cd622f5a8da",
             "type": "leaf",
             "state": {
               "type": "hearth-home-view",
@@ -229,7 +229,7 @@
       "hearth:Open Hearth home": false
     }
   },
-  "active": "907b4ce5c8dbf9ed",
+  "active": "6e076cd622f5a8da",
   "lastOpenFiles": [
     "obsidian-git-sync/100 - Index/Ruotsi script.md",
     "testi.md",
