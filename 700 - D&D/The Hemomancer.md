@@ -220,156 +220,86 @@ False Life
 Fog Cloud
 Ice Knife
 Identify
-
-Inflic Wounds
-
+Inflict Wounds
 Mage Armor
-
 Magic Missile
-
 Ray of Sickness
-
 Sleep
-
 Thunderwave
-
 Witch Bolt
 
-##### 2nd Level
+### 2nd Level
 
-{{width:9px}}
 Acid Arrow
-
 Animal Messenger
-
 Blindness/Deafness
-
 Cloud of Daggers
-
 Crown of Madness
-
 Darkness
-
 Darkvision
-
 Earthbind
-
 Hold Person
-
 Invisibility
-
 Mind Spike
-
 Misty Step
-
 Moonbeam
-
 Ray of Enfeeblement
 
-\column
+### 3rd Level
 
-::::
-
-##### 3rd Level
-
-{{width:9px}} 
 Animate Dead
-
 Bestow Curse
-
 Counterspell
-
 Dispel Magic
-
 Feign Death
-
 Fire ball
-
 Glyph of Warding
-
 Hunger of Hadar
-
 Lightning Bolt
-
 Revivify
-
 Slow
-
 Vampiric Touch
 
-##### 4th Level
+### 4th Level
 
-{{width:9px}}
 Black Tentacles
-
 Blight
-
 Charm Monster
-
 Confusion
-
 Death Ward
-
 Elemental Bane
-
 Fire Shield
-
 Ice Storm
-
 Otto’s Irresistible Dance
-
 Polymorph
-
 Shadow of Moil
-
 Tenser’s Transformation
-
 Vitriolic Sphere
 
-##### 5th Level
+### 5th Level
 
-{{width:9px}}
 Cloudkill
-
 Contagion
-
 Destructive Wave
-
 Dominate Person
-
 Enervation
-
 Flame Strike
-
 Immolation
-
 Insect Plague
-
 Maelstrom
-
 Modify Memory
-
 Negative Energy Flood
-
 Raise Dead
 
-##### 6th Level
+### 6th Level
 
-{{width:9px}}
 Chain Lightning
-
 Circle of Death
-
 Create Homunculus
-
 Disintegrate
-
 Eyebite
-
 Harm
-
 Magic Jar
-
 Mass Suggestion
 
 True Seeing
