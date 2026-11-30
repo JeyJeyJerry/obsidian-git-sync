@@ -1,29 +1,27 @@
-# The Hemomancer
 
-| Level | Proficiency | Features                       | Cantrips | Spells  | Max Spell Level | Spell Slots |
-|      ^| Bonus      ^|                               ^| Known   ^| Know   ^|                ^|            ^|
-|:-----:|:-----------:|:-------------------------------|:--------:|:-------:|:---------------:|:-----------:|
-|  1st  | +2          | Hemomancy, Resistance to Death |    4     |    2    | 2               |     2       |
-|  2nd  | +2          | Blood Mark                     |    4     |    3    | 3               |     2       |
-|  3rd  | +2          | Sanguine Soul                  |    4     |    4    | 4               |     3       |
-|  4th  | +2          | Ability Score Improvement      |    5     |    5    | 4               |     4       |
-|  5th  | +3          | -                              |    5     |    6    | 4               |     5       |
-|  6th  | +3          | Sanguine Soul Feature          |    5     |    7    | 4               |     6       |
-|  7th  | +3          | -                              |    5     |    8    | 4               |     7       |
-|  8th  | +3          | Ability Score Improvement      |    5     |    9    | 4               |     8       |
-|  9th  | +4          | -                              |    5     |    10   | 4               |     9       |
-| 10th  | +4          | Blood Mark Improvement         |    6     |    11   | 4               |     10      |
-| 11th  | +4          | -                              |    6     |    12   | 4               |     11      |
-| 12th  | +4          | Ability Score Improvement      |    6     |    12   | 4               |     12      |
-| 13th  | +5          | -                              |    6     |    13   | 4               |     13      |
-| 14th  | +5          | Sanguine Soul Feature          |    6     |    13   | 4               |     14      |
-| 15th  | +5          | -                              |    6     |    14   | 4               |     15      |
-| 16th  | +5          | Ability Score Improvement      |    6     |    14   | 4               |     16      |
-| 17th  | +6          | -                              |    6     |    15   | 4               |     17      |
-| 18th  | +6          | -                              |    6     |    15   | 4               |     18      |
-| 19th  | +6          | Ability Score Improvement      |    6     |    15   | 4               |     19      |
-| 20th  | +6          | Soul Explosion                 |    6     |    15   | 4               |     20      |
-}}
+| Level | Proficiency Bonus | Features                       | Cantrips Known | Spells Known | Max Spell Level | Spell Slots |
+| :---: | :---------------: | :----------------------------- | :------------: | :----------: | :-------------: | :---------: |
+| 1st   | +2                | Hemomancy, Resistance to Death | 4              | 2            | 2               | 2           |
+| 2nd   | +2                | Blood Mark                     | 4              | 3            | 3               | 2           |
+| 3rd   | +2                | Sanguine Soul                  | 4              | 4            | 4               | 3           |
+| 4th   | +2                | Ability Score Improvement      | 5              | 5            | 4               | 4           |
+| 5th   | +3                | -                              | 5              | 6            | 4               | 5           |
+| 6th   | +3                | Sanguine Soul Feature          | 5              | 7            | 4               | 6           |
+| 7th   | +3                | -                              | 5              | 8            | 4               | 7           |
+| 8th   | +3                | Ability Score Improvement      | 5              | 9            | 4               | 8           |
+| 9th   | +4                | -                              | 5              | 10           | 4               | 9           |
+| 10th  | +4                | Blood Mark Improvement         | 6              | 11           | 4               | 10          |
+| 11th  | +4                | -                              | 6              | 12           | 4               | 11          |
+| 12th  | +4                | Ability Score Improvement      | 6              | 12           | 4               | 12          |
+| 13th  | +5                | -                              | 6              | 13           | 4               | 13          |
+| 14th  | +5                | Sanguine Soul Feature          | 6              | 13           | 4               | 14          |
+| 15th  | +5                | -                              | 6              | 14           | 4               | 15          |
+| 16th  | +5                | Ability Score Improvement      | 6              | 14           | 4               | 16          |
+| 17th  | +6                | -                              | 6              | 15           | 4               | 17          |
+| 18th  | +6                | -                              | 6              | 15           | 4               | 18          |
+| 19th  | +6                | Ability Score Improvement      | 6              | 15           | 4               | 19          |
+| 20th  | +6                | Soul Explosion                 | 6              | 15           | 4               | 20          |
+
 
 ## Class Features
 
@@ -32,7 +30,6 @@ As a hemomancer, you gain the following features:
 ### Hit Points
 
 **Hit Dice:** 1d6 per hemomancer level
-___
 **Hit Points at 1st Level:** 6 + your Constitution modifier per hemomancer level
 
 ### Proficiencies
