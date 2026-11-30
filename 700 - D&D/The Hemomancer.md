@@ -178,86 +178,50 @@ At 3rd level, you acquire the training necessary to effectively arm yourself for
 
 ### Sanguine Blade
 
-Also at 3rd level, when you hit a creature with a melee weapon attack, you
-choose to take 1d4 necrotic damage. This damage can’t be mitigated. If you
-choose to take damage your attack deals an extra 1d4 + your Constitution
-modifier necrotic damage. You can deal this extra damage only once per turn.
+Also at 3rd level, when you hit a creature with a melee weapon attack, you choose to take 1d4 necrotic damage. This damage can’t be mitigated. If you choose to take damage your attack deals an extra 1d4 + your Constitution modifier necrotic damage. You can deal this extra damage only once per turn.
 
 ### Extra Attack
 
-Beginning at 6th level, you can attack twice, instead of once, whenever you take
-the Attack action on your turn.
+Beginning at 6th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 ### Combat Mastery
 
-At 14th level, you have learned to weave spell in between your attacks. When
-you make to attacks as a part of your Attack action you can substitute one of
-them with either a Cantrip with a cast time of an action or a 1st level spell with
-a cast time of an action.
+At 14th level, you have learned to weave spell in between your attacks. When you make to attacks as a part of your Attack action you can substitute one of them with either a Cantrip with a cast time of an action or a 1st level spell with a cast time of an action.
 
-\page
+## Spell List
 
-### Spell List
+### Cantrips (0 Level) 
 
-::
-
-##### Cantrips (0 Level) 
-
-{{width:9px}}
 Acid Splash
-
 Blade Ward
-
 Chill Touch
-
 Friends
-
 Frost Bite
-
 Infestation
-
 Mage Hand
-
 Poison Spray
-
 Prestidigitation
-
 Ray of Frost
-
 Shocking Grasp
-
 Spare the Dying
-
 Thunderclap
-
 True Strike
 
-##### 1st Level 
+### 1st Level 
 
-{{width:9px}}
 Absorb Elements
-
 Bane
-
 Cause Fear
-
 Chaos Bolt
-
 Charm Person
-
 Detect magic
-
 Detect Poison
-
 False Life
-
 Fog Cloud
-
 Ice Knife
-
 Identify
 
-Inflict Wounds
+Inflic Wounds
 
 Mage Armor
 
