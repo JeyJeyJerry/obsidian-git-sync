@@ -35,25 +35,18 @@ As a hemomancer, you gain the following features:
 ### Proficiencies
 
 **Armor:** None
-___
 **Weapons:** Daggers, darts, slings, quarterstaffs, light crossbows
-___
 **Tools:** None
-___
 **Saving Throws:** Constitution, Charisma
-___
 **Skills:** Choose two from Arcana, Intimidation, Medicine, Nature, Religion
 
 ### Equipment
 
-You start with the following equipment, in addition to the equipment granted
-by your background:
+You start with the following equipment, in addition to the equipment granted by your background:
 
 - (a) a light crossbow and 20 bolts or (b) any simple weapon
 - (a) a dungeoneer’s pack or (b) an explorer’s pack
 - two daggers
-
-\column
 
 ## Hemomancy
 
