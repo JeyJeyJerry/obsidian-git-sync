@@ -1,7 +1,5 @@
 # The Hemomancer
 
-{{classTable,frame,decoration,wide
-##### The Hemomancer
 | Level | Proficiency | Features                       | Cantrips | Spells  | Max Spell Level | Spell Slots |
 |      ^| Bonus      ^|                               ^| Known   ^| Know   ^|                ^|            ^|
 |:-----:|:-----------:|:-------------------------------|:--------:|:-------:|:---------------:|:-----------:|
