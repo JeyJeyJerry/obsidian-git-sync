@@ -301,52 +301,30 @@ Eyebite
 Harm
 Magic Jar
 Mass Suggestion
-
 True Seeing
 
-\column
+### 7th Level 
 
-::::
-
-##### 7th Level 
-
-{{width:9px}}
 Crown of Stars
-
 Delayed Blast Fireball
-
 Finger of Death
-
 Prismatic Spray
-
 Power Word Pain
-
 Resurrection
-
 Teleport
 
-##### 8th Level
+### 8th Level
 
-{{width:9px}}
 Abi-Dalzim’s Horrid Wilting
-
 Clone
-
 Dominate Monster
-
 Feeblemind
-
 Maddening Darkness
-
 Power Word Stun
 
-##### 9th Level
+### 9th Level
 
-{{width:9px}}
 Imprisonment
-
 Meteor Swarm
-
 Power Word Kill
-
 True Resurrection

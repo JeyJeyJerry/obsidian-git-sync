@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "obsidian-git-sync/700 - D&D/The Hemomancer.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -228,8 +228,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 353.918701171875,
-    "collapsed": true
+    "width": 353.918701171875
   },
   "left-ribbon": {
     "hiddenItems": {
