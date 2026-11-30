@@ -98,9 +98,7 @@ At 20th level, you can unleash a barrage of hardened spikes of blood towards you
 
 #### Extended Spell List
 
-Your Vampiric Soul lets you choose from an expanded list of spells when you
-learn a hemomancer spell. The following spells are added to the hemomancy
-spell list for you.
+Your Vampiric Soul lets you choose from an expanded list of spells when you learn a hemomancer spell. The following spells are added to the hemomancy spell list for you.
 
 | Spells                            | Spell Level |
 |:----------------------------------|:-----------:|
@@ -116,34 +114,21 @@ spell list for you.
 
 ### Geater Regeneration
 
-At 3rd level, you learn to regain additional vitality through your magic. When
-you regain hit points through one of your hemomancer spells or features you
-can regain additional it point equal to your Constitution modifier.
+At 3rd level, you learn to regain additional vitality through your magic. When you regain hit points through one of your hemomancer spells or features you can regain additional it point equal to your Constitution modifier.
 
 ### Destructive Hemomancy
 
-At 6th level, you unleash the full destructive power of your hemomancy. Any
-damage you take from your hemomancy feature is doubled. The increased dam-
-age taken from hemomancy due to this feature is counted towards the damage
-dealt by hemomancy to the target of the spell.
+At 6th level, you unleash the full destructive power of your hemomancy. Any damage you take from your hemomancy feature is doubled. The increased damage taken from hemomancy due to this feature is counted towards the damage dealt by hemomancy to the target of the spell.
 
 ### Crimson Wings
 
-At 14th level, you can the ability to use your hemomancy to take flight. You
-can use your action to sprout bloody wings from your back and gain a flying
-speed of 30 feet and temporary hit point equal to your level. These effects last
-for 1 minute or until you end them as a bonus action.
-Once you use this trait, you can’t use it again until you finish a long rest.
-
-\page
+At 14th level, you can the ability to use your hemomancy to take flight. You can use your action to sprout bloody wings from your back and gain a flying speed of 30 feet and temporary hit point equal to your level. These effects last for 1 minute or until you end them as a bonus action. Once you use this trait, you can’t use it again until you finish a long rest.
 
 ## Dualistic Soul
-:
+
 #### Extended Spell List
 
-Your Dualistic Soul lets you choose from an expanded list of spells when you
-learn a hemomancer spell. The following spells are added to the hemomancy
-spell list for you.
+Your Dualistic Soul lets you choose from an expanded list of spells when you learn a hemomancer spell. The following spells are added to the hemomancy spell list for you.
 
 | Spells                                | Spell Level |
 |:--------------------------------------|:-----------:|
