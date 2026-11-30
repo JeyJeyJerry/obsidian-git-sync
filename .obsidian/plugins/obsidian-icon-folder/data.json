@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": "#d79921",
     "recentlyUsedIcons": [
+      "FasDragon",
       "FasGears",
       "LiFile",
       "LiHouse",
-      "LiHome",
-      "LiVault"
+      "LiHome"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -41,5 +41,6 @@
   "obsidian-git-sync": "LiVault",
   "obsidian-git-sync/600 - Files": "LiFile",
   "obsidian-git-sync/500 - Daily Notes": "LiCalendarDays",
-  "obsidian-git-sync/400 - Projects": "FasGears"
+  "obsidian-git-sync/400 - Projects": "FasGears",
+  "obsidian-git-sync/700 - D&D": "FasDragon"
 }
