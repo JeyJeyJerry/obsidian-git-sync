@@ -69,13 +69,12 @@ You know two 1st-level spells of your choice from the hemomancer spell list. The
 Constitution is your spellcasting ability for your hemomancer spells, since the power of your magic on the strenght and purity of your blood. You use your Constituion whenever a spell refers to your spellcasting ability. In addition, you use your Constitution modifier when setting the saving throw DC for a hemomancer spell you cast and when making an attack roll with one.
 
 **Spell save DC** = 8 + your proficiency bonus + your Constitution modifier
-:
+
 **Spell attack modifier** = your proficiency bonus + your Constitution modifier
-:
+
 ### Ritual Casting 
 
-You can cast a hemomancer spell as a ritual if a spell you know has the ritual
-tag.
+You can cast a hemomancer spell as a ritual if a spell you know has the ritual tag.
 
 ### Arcane Focus
 
@@ -87,24 +86,11 @@ At 1st level, you gain advantage on death saving throws.
 
 ### Blood Mark
 
-At 2nd level, you can mark the next target of for consumption. As a bonus
-action you choose a creature you can see that is within 90ft. of you. For the
-next 10 minutes if you make the target drop to 0 hit points you heal 1d4 + your
-Constitution modifier hit points and you can use a bonus action on a subsequent
-turn of yours to mark a new creature. At 10th level, the healing from this feature increases to 2d4 + your Consti-
-tution modifier. You can use this feature a number of times equal to your proficiency modifier.
-When you finish a long rest, you regain all expended uses.
-
-\column
+At 2nd level, you can mark the next target of for consumption. As a bonus action you choose a creature you can see that is within 90ft. of you. For the next 10 minutes if you make the target drop to 0 hit points you heal 1d4 + your Constitution modifier hit points and you can use a bonus action on a subsequent turn of yours to mark a new creature. At 10th level, the healing from this feature increases to 2d4 + your Constitution modifier. You can use this feature a number of times equal to your proficiency modifier. When you finish a long rest, you regain all expended uses.
 
 ### Soul Explosion
 
-At 20th level, you can unleash a barrage of hardened spikes of blood towards
-you enemies. As an action you choose to take up to 30 necrotic damage. Each
-enemy in a 30 foot-radius sphere centered on you must make a Dexterity saving
-throw. A target takes necrotic damage equal to double the damage you chose to
-take from this feature on a failed save, or half as much damage on a successful
-one. You must finish a long rest to use this feature again.
+At 20th level, you can unleash a barrage of hardened spikes of blood towards you enemies. As an action you choose to take up to 30 necrotic damage. Each enemy in a 30 foot-radius sphere centered on you must make a Dexterity saving throw. A target takes necrotic damage equal to double the damage you chose to take from this feature on a failed save, or half as much damage on a successful one. You must finish a long rest to use this feature again.
 
 ## Sanguine Soul Options
 
