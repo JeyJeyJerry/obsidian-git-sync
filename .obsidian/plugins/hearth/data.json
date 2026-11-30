@@ -13,9 +13,11 @@
   "newNoteFolder": "",
   "newNoteFilename": "",
   "searchContents": true,
+  "searchScrollToMatch": true,
   "searchInstantAnswers": true,
   "hiddenInstantAnswers": [],
   "searchEngine": "omnisearch",
+  "numberFormat": ".",
   "webSearchEngine": "duckduckgo",
   "backgroundKind": "default",
   "backgroundValue": "",
@@ -30,6 +32,7 @@
   "focusSearchOnOpen": false,
   "liveRefresh": false,
   "liveSettingsSync": true,
+  "deviceLocalState": false,
   "mobileSearchOnly": false,
   "showMobileActionBar": true,
   "mobileActionButtons": [
@@ -77,7 +80,7 @@
   "mobilePerformanceTier": "balanced",
   "lowPowerBackgroundColor": "#4a4459",
   "pauseWhenUnfocused": true,
-  "compact": false,
+  "density": "roomy",
   "arrangeButtonVisibility": "always",
   "dashboardSwitcherVisibility": "always",
   "cardOpacity": 0.5,
@@ -85,6 +88,7 @@
   "cardRadius": 14,
   "cardBorderWidth": 1,
   "hiddenFilters": [],
+  "strictFilters": false,
   "dashboards": [
     {
       "id": "dash-mu1uar4w-269",
@@ -196,7 +200,6 @@
       "cardBlur": 0,
       "cardRadius": 12,
       "cardBorderWidth": 1,
-      "compact": true,
       "background": {
         "kind": "none",
         "value": "",
@@ -205,7 +208,8 @@
       },
       "backgroundLayout": "full",
       "dashboardSwitcherVisibility": "hover",
-      "searchPlaceholder": "Omnisearch"
+      "searchPlaceholder": "Omnisearch",
+      "density": "compact"
     }
   ],
   "activeDashboardId": "dash-mu1uar4w-269",
@@ -222,11 +226,14 @@
   "taskFields": [],
   "customFileIcons": true,
   "iconizeIconProperty": "icon",
+  "frontmatterIconsWithoutPlugin": false,
+  "frontMatterTitles": true,
   "operonIntegration": true,
   "operonWrites": false,
   "maxWidth": 1600,
   "fullWidth": false,
-  "lastSeenVersion": "3.3.0",
+  "lastSeenVersion": "3.10.0",
+  "rssRead": {},
   "setupStatus": "done",
   "authorKey": "",
   "authorKeySaved": false,

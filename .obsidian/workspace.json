@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "The Hemomancer"
             }
+          },
+          {
+            "id": "4b52bbe452357012",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "obsidian-git-sync/700 - D&D/The Hemomancer.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "The Hemomancer"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -228,7 +253,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 353.918701171875
+    "width": 353.918701171875,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -242,7 +268,7 @@
       "hearth:Open Hearth home": false
     }
   },
-  "active": "6e076cd622f5a8da",
+  "active": "4b52bbe452357012",
   "lastOpenFiles": [
     "obsidian-git-sync/700 - D&D/The Hemomancer.md",
     "obsidian-git-sync/700 - D&D",
