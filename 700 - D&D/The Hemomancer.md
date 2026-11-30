@@ -144,39 +144,21 @@ Your Dualistic Soul lets you choose from an expanded list of spells when you lea
 
 ### Regenerative Channeling
 
-At 3rd level, you’ve learned how to heal your allies with your hemomancy. When
-a creature regains hit points from a hemomancer spell or feature you can use
-your bonus action to heal a creature within 30 feet of the original target instead.
-After you use this feature you regain hit points equal to a third of the amount
-of hit points regained by the new target (rounded down).
+At 3rd level, you’ve learned how to heal your allies with your hemomancy. When a creature regains hit points from a hemomancer spell or feature you can use your bonus action to heal a creature within 30 feet of the original target instead. After you use this feature you regain hit points equal to a third of the amount of hit points regained by the new target (rounded down).
 
 ### Life Tether
 
-At 6th level, you can redirect harm done to an ally to yourself. You can spend
-your action to choose willing creature within 30 feet of you as your target. For
-1 minute and while the target of this feature is within 30 feet of you the target
-takes half damage from all sources and you take necrotic damage equal to the
-damage the target takes. This damage can’t be mitigated. You can end this
-feature early as a bonus action.
-You can use this feature a number of times equal to your proficiency modifier.
-You regain expended uses when you finish a long rest.
+At 6th level, you can redirect harm done to an ally to yourself. You can spend your action to choose willing creature within 30 feet of you as your target. For 1 minute and while the target of this feature is within 30 feet of you the target takes half damage from all sources and you take necrotic damage equal to the damage the target takes. This damage can’t be mitigated. You can end this feature early as a bonus action. You can use this feature a number of times equal to your proficiency modifier. You regain expended uses when you finish a long rest.
 
 ### Self Regeneration
 
-At 14th level, your allies vitality affects your own. When you use a hemomancer
-feature of spell to cause an ally to regain hit points you can choose to regain hit
-points equal to the amount your ally regained.
-You must finish a long rest to use this feature again.
-
-\column
+At 14th level, your allies vitality affects your own. When you use a hemomancer feature of spell to cause an ally to regain hit points you can choose to regain hit points equal to the amount your ally regained. You must finish a long rest to use this feature again.
 
 ## Fighter's Soul
-:
+
 #### Extended Spell List
 
-Your Fighter’s Soul lets you choose from an expanded list of spells when you
-learn a hemomancer spell. The following spells are added to the hemomancy
-spell list for you.
+Your Fighter’s Soul lets you choose from an expanded list of spells when you learn a hemomancer spell. The following spells are added to the hemomancy spell list for you.
 
 | Spells                                 | Spell Level |
 |:---------------------------------------|:-----------:|
@@ -192,8 +174,7 @@ spell list for you.
 
 ### Martial Training
 
-At 3rd level, you acquire the training necessary to effectively arm yourself for
-battle. You gain proficiency with medium armor, shields, and martial weapons.
+At 3rd level, you acquire the training necessary to effectively arm yourself for battle. You gain proficiency with medium armor, shields, and martial weapons.
 
 ### Sanguine Blade
 
