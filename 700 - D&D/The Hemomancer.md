@@ -50,22 +50,15 @@ You start with the following equipment, in addition to the equipment granted by 
 
 ## Hemomancy
 
-You have learned to use your own blood as a conduit for your magic. The
-strength of your blood amplifies your spells.
+You have learned to use your own blood as a conduit for your magic. The strength of your blood amplifies your spells.
 
 ### Cantrips
 
-At 1st level, you know four cantrips of your choice from the hemomancer spell
-list. You learn additional hemomancer cantrips of your choice at higher levels,
-as shown in the Cantrips Known column of the Wizard table.
+At 1st level, you know four cantrips of your choice from the hemomancer spell list. You learn additional hemomancer cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Wizard table.
 
 ### Spell Slots and Casting Spells
 
-The Hemomancer table shows how many spell slots you have to cast your hemo-
-mancer spells. To cast one of these spells, you must first expend a slot and then
-take necrotic damage equal to 1d4 times the level of the spell you cast. This
-damage can’t be reduced in any way and can’t break the your concentration.
-You regain all expended spell slots when you finish a long rest.
+The Hemomancer table shows how many spell slots you have to cast your hemomancer spells. To cast one of these spells, you must first expend a slot and then take necrotic damage equal to 1d4 times the level of the spell you cast. This damage can’t be reduced in any way and can’t break the your concentration. You regain all expended spell slots when you finish a long rest.
 After you have cast a spell as described above a single of target of the spell
 cast takes extra necrotic damage equal to double the damage you took from this
 feature while casting the spell. This damage doesn’t trigger effects of the spell
