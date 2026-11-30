@@ -58,39 +58,16 @@ At 1st level, you know four cantrips of your choice from the hemomancer spell li
 
 ### Spell Slots and Casting Spells
 
-The Hemomancer table shows how many spell slots you have to cast your hemomancer spells. To cast one of these spells, you must first expend a slot and then take necrotic damage equal to 1d4 times the level of the spell you cast. This damage can’t be reduced in any way and can’t break the your concentration. You regain all expended spell slots when you finish a long rest.
-After you have cast a spell as described above a single of target of the spell
-cast takes extra necrotic damage equal to double the damage you took from this
-feature while casting the spell. This damage doesn’t trigger effects of the spell
-cast that would otherwise trigger on damage taken by the target.
-For example, if you know the 1st-level spell inflict wounds you can expend
-one of your spell slots and choose to take either 1d4 damage to cast it at 1st-level
-or 2d4 to cast it at 2nd-level.
-
-\page
-
-
+The Hemomancer table shows how many spell slots you have to cast your hemomancer spells. To cast one of these spells, you must first expend a slot and then take necrotic damage equal to 1d4 times the level of the spell you cast. This damage can’t be reduced in any way and can’t break the your concentration. You regain all expended spell slots when you finish a long rest. After you have cast a spell as described above a single of target of the spell cast takes extra necrotic damage equal to double the damage you took from this feature while casting the spell. This damage doesn’t trigger effects of the spell cast that would otherwise trigger on damage taken by the target. For example, if you know the 1st-level spell inflict wounds you can expend one of your spell slots and choose to take either 1d4 damage to cast it at 1st-level or 2d4 to cast it at 2nd-level.
 
 ### Spells Known of 1st Level and Higher
 
-You know two 1st-level spells of your choice from the hemomancer spell list.
-The Spells Known column of the Hemomancer table shows when you learn
-more hemomancer spells of your choice. Each of these spells must be at least of
-the level shown in the Max Spell Level column. For instance, when you reach
-3rd level in this class, you can learn one new spell of 1st or 2nd level.
-Additionally, when you gain a level in this class, you can choose one of
-the hemomancer spells you know and replace it with another spell from the
-hemomacer spell list, which also must be at least of the level shown in the Max
-Spell Level column.
+You know two 1st-level spells of your choice from the hemomancer spell list. The Spells Known column of the Hemomancer table shows when you learn more hemomancer spells of your choice. Each of these spells must be at least of the level shown in the Max Spell Level column. For instance, when you reach 3rd level in this class, you can learn one new spell of 1st or 2nd level. Additionally, when you gain a level in this class, you can choose one of the hemomancer spells you know and replace it with another spell from the hemomacer spell list, which also must be at least of the level shown in the Max Spell Level column.
 
 ### Spellcasting Ability
 
-Constitution is your spellcasting ability for your hemomancer spells, since the
-power of your magic on the strenght and purity of your blood. You use your
-Constituion whenever a spell refers to your spellcasting ability. In addition,
-you use your Constitution modifier when setting the saving throw DC for a
-hemomancer spell you cast and when making an attack roll with one.
-:
+Constitution is your spellcasting ability for your hemomancer spells, since the power of your magic on the strenght and purity of your blood. You use your Constituion whenever a spell refers to your spellcasting ability. In addition, you use your Constitution modifier when setting the saving throw DC for a hemomancer spell you cast and when making an attack roll with one.
+
 **Spell save DC** = 8 + your proficiency bonus + your Constitution modifier
 :
 **Spell attack modifier** = your proficiency bonus + your Constitution modifier
